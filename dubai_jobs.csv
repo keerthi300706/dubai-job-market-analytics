@@ -1,0 +1,501 @@
+Job_Title,Sector,Skills,Experience_Required,Salary_AED,Post_Date
+Data Analyst,Real Estate,"CRM,Sales,Excel",5,7638,2026-06-13
+Business Analyst,Hospitality,"Customer Service,Management",4,7602,2026-04-02
+Data Analyst,Tech,"Power BI,Python,AI",2,12516,2026-05-22
+Business Analyst,Healthcare,"Excel,Medical Data,Analytics",2,13542,2026-04-01
+Data Analyst,Finance,"Accounting,Finance,SAP",1,5607,2026-05-26
+Business Analyst,Real Estate,"CRM,Excel,Sales",5,11691,2026-06-02
+HR Analyst,Tech,"Power BI,Excel,Python",6,9151,2026-04-14
+HR Analyst,Real Estate,"Excel,Sales,CRM",5,3802,2026-04-29
+Business Analyst,Hospitality,"Management,Customer Service",4,7218,2026-04-12
+HR Analyst,Hospitality,"Management,Customer Service",3,3988,2026-06-26
+Accountant,Finance,"Accounting,SAP,Finance",3,4760,2026-05-01
+Data Analyst,Finance,"SAP,Accounting,Finance",5,6877,2026-06-16
+HR Analyst,Real Estate,"Sales,CRM,Excel",4,13579,2026-05-08
+Business Analyst,Hospitality,"Management,Customer Service",2,3287,2026-06-16
+Business Analyst,Hospitality,"Customer Service,Management",7,14582,2026-05-04
+HR Analyst,Hospitality,"Management,Customer Service",6,3822,2026-04-08
+Accountant,Healthcare,"Medical Data,Analytics,Excel",5,5509,2026-06-01
+Accountant,Real Estate,"CRM,Sales,Excel",7,7710,2026-04-08
+Business Analyst,Healthcare,"Analytics,Excel,Medical Data",7,14794,2026-06-25
+Accountant,Real Estate,"Sales,Excel,CRM",5,14229,2026-04-08
+Business Analyst,Hospitality,"Management,Customer Service",2,12172,2026-06-07
+Accountant,Healthcare,"Excel,Medical Data,Analytics",1,14387,2026-04-19
+HR Analyst,Healthcare,"Medical Data,Analytics,Excel",8,5430,2026-05-17
+Software Engineer,Healthcare,"Medical Data,Excel,Analytics",7,11560,2026-04-02
+Data Analyst,Tech,"Power BI,Python,SQL",0,8313,2026-04-29
+HR Analyst,Tech,"Power BI,AI,SQL",7,10951,2026-05-16
+Accountant,Finance,"Finance,Excel,SAP",2,7190,2026-06-22
+HR Analyst,Finance,"SAP,Accounting,Excel",5,14848,2026-05-31
+Software Engineer,Finance,"Accounting,Excel,Finance",7,14406,2026-04-02
+Business Analyst,Hospitality,"Customer Service,Management",6,6576,2026-04-21
+Data Analyst,Real Estate,"Excel,CRM,Sales",8,4017,2026-04-28
+Software Engineer,Hospitality,"Customer Service,Management",0,13398,2026-05-12
+HR Analyst,Finance,"SAP,Finance,Accounting",4,13096,2026-06-08
+Data Analyst,Healthcare,"Medical Data,Excel,Analytics",5,12369,2026-06-13
+HR Analyst,Healthcare,"Medical Data,Analytics,Excel",3,4040,2026-06-02
+HR Analyst,Healthcare,"Medical Data,Analytics,Excel",1,8027,2026-05-10
+Accountant,Tech,"Python,Excel,AI",5,6287,2026-06-03
+Data Analyst,Real Estate,"Excel,Sales,CRM",4,13700,2026-04-25
+Accountant,Finance,"Finance,SAP,Accounting",4,3107,2026-05-10
+Accountant,Hospitality,"Management,Customer Service",0,8276,2026-04-28
+HR Analyst,Tech,"Power BI,AI,Excel",6,6395,2026-04-15
+Business Analyst,Tech,"AI,Python,Excel",0,11693,2026-04-13
+Accountant,Healthcare,"Analytics,Medical Data,Excel",6,8881,2026-05-01
+Data Analyst,Hospitality,"Management,Customer Service",0,14278,2026-06-11
+Software Engineer,Finance,"Finance,SAP,Excel",5,7962,2026-06-26
+Software Engineer,Healthcare,"Excel,Medical Data,Analytics",6,11338,2026-04-12
+Data Analyst,Tech,"Power BI,SQL,Excel",0,10539,2026-06-26
+HR Analyst,Healthcare,"Excel,Analytics,Medical Data",8,7072,2026-05-05
+HR Analyst,Finance,"Finance,Excel,Accounting",7,12670,2026-06-11
+Data Analyst,Real Estate,"Excel,CRM,Sales",7,10180,2026-04-12
+Software Engineer,Tech,"SQL,Excel,Python",5,13752,2026-05-15
+Business Analyst,Finance,"Accounting,Excel,Finance",6,11856,2026-05-20
+Data Analyst,Healthcare,"Excel,Analytics,Medical Data",0,14709,2026-06-16
+Software Engineer,Tech,"Python,Power BI,AI",4,7375,2026-05-13
+Business Analyst,Hospitality,"Management,Customer Service",0,12082,2026-04-20
+Business Analyst,Finance,"Finance,Accounting,SAP",4,9160,2026-04-24
+Software Engineer,Tech,"AI,Excel,SQL",6,6332,2026-05-06
+Software Engineer,Real Estate,"CRM,Sales,Excel",0,14230,2026-06-09
+HR Analyst,Healthcare,"Excel,Medical Data,Analytics",1,13960,2026-04-08
+Software Engineer,Real Estate,"CRM,Excel,Sales",1,13703,2026-04-27
+Accountant,Hospitality,"Management,Customer Service",1,4371,2026-04-25
+Data Analyst,Hospitality,"Management,Customer Service",6,13625,2026-05-07
+Business Analyst,Tech,"Power BI,Python,SQL",6,8293,2026-04-12
+Data Analyst,Hospitality,"Customer Service,Management",6,4653,2026-06-01
+Accountant,Healthcare,"Analytics,Medical Data,Excel",0,4351,2026-04-09
+Software Engineer,Finance,"SAP,Finance,Accounting",8,11613,2026-06-09
+Business Analyst,Tech,"AI,Python,Power BI",8,13302,2026-04-08
+Accountant,Hospitality,"Management,Customer Service",3,8678,2026-04-17
+Business Analyst,Healthcare,"Analytics,Excel,Medical Data",8,7404,2026-05-01
+HR Analyst,Real Estate,"CRM,Excel,Sales",5,14782,2026-04-27
+Business Analyst,Healthcare,"Analytics,Medical Data,Excel",7,4467,2026-06-13
+Data Analyst,Real Estate,"CRM,Excel,Sales",1,5425,2026-04-28
+Accountant,Tech,"Python,Excel,AI",5,14636,2026-04-02
+Accountant,Hospitality,"Customer Service,Management",5,8896,2026-05-21
+Accountant,Tech,"AI,Python,Excel",3,3305,2026-04-21
+Data Analyst,Hospitality,"Management,Customer Service",8,9833,2026-06-08
+Accountant,Finance,"Excel,Finance,Accounting",0,6158,2026-05-09
+Accountant,Tech,"SQL,Excel,AI",1,10403,2026-04-11
+Business Analyst,Hospitality,"Customer Service,Management",0,6114,2026-04-01
+Business Analyst,Tech,"Python,AI,Excel",8,10251,2026-06-08
+Data Analyst,Finance,"Finance,Excel,SAP",1,6445,2026-06-05
+HR Analyst,Real Estate,"Excel,CRM,Sales",4,8781,2026-05-05
+Accountant,Tech,"AI,Excel,Power BI",5,9336,2026-04-07
+Business Analyst,Finance,"Accounting,Excel,SAP",0,9689,2026-06-09
+Software Engineer,Finance,"SAP,Finance,Excel",4,13090,2026-06-23
+Business Analyst,Healthcare,"Medical Data,Excel,Analytics",4,8071,2026-04-30
+Business Analyst,Healthcare,"Analytics,Medical Data,Excel",3,12517,2026-04-20
+Business Analyst,Hospitality,"Management,Customer Service",5,3205,2026-06-03
+HR Analyst,Healthcare,"Excel,Analytics,Medical Data",7,3559,2026-04-10
+Accountant,Hospitality,"Management,Customer Service",4,5859,2026-05-14
+Business Analyst,Finance,"Accounting,Finance,Excel",0,7131,2026-05-29
+Software Engineer,Hospitality,"Management,Customer Service",4,13540,2026-06-29
+Data Analyst,Real Estate,"Sales,Excel,CRM",8,12525,2026-05-09
+Business Analyst,Finance,"Finance,Accounting,Excel",5,10454,2026-06-04
+Business Analyst,Healthcare,"Excel,Medical Data,Analytics",5,5161,2026-06-03
+Accountant,Healthcare,"Medical Data,Excel,Analytics",6,3953,2026-04-05
+Data Analyst,Finance,"Finance,Accounting,SAP",2,8231,2026-06-09
+HR Analyst,Finance,"Finance,Excel,SAP",7,12023,2026-05-28
+Data Analyst,Real Estate,"Sales,CRM,Excel",1,5999,2026-05-21
+Data Analyst,Hospitality,"Customer Service,Management",1,9140,2026-04-20
+Data Analyst,Hospitality,"Management,Customer Service",5,9549,2026-04-04
+Accountant,Tech,"Python,SQL,Excel",2,11026,2026-06-05
+Accountant,Real Estate,"CRM,Sales,Excel",8,11657,2026-05-12
+Accountant,Healthcare,"Excel,Medical Data,Analytics",7,5728,2026-05-27
+Data Analyst,Real Estate,"Sales,CRM,Excel",1,9366,2026-05-02
+Data Analyst,Hospitality,"Customer Service,Management",4,7850,2026-04-04
+Business Analyst,Healthcare,"Medical Data,Excel,Analytics",8,5899,2026-06-06
+HR Analyst,Tech,"SQL,Python,Excel",0,12661,2026-05-22
+Accountant,Real Estate,"Excel,Sales,CRM",7,9359,2026-04-30
+HR Analyst,Healthcare,"Medical Data,Analytics,Excel",8,13467,2026-06-26
+Data Analyst,Tech,"Power BI,AI,Excel",6,3539,2026-06-26
+Software Engineer,Real Estate,"Sales,CRM,Excel",8,8336,2026-06-18
+Data Analyst,Real Estate,"CRM,Excel,Sales",8,11958,2026-05-26
+Software Engineer,Tech,"Python,Power BI,AI",7,7534,2026-06-22
+Data Analyst,Finance,"SAP,Excel,Finance",7,7387,2026-04-09
+Business Analyst,Hospitality,"Management,Customer Service",8,14649,2026-06-04
+Software Engineer,Tech,"Excel,SQL,Python",6,7355,2026-04-02
+Software Engineer,Healthcare,"Medical Data,Analytics,Excel",5,6559,2026-06-24
+Business Analyst,Healthcare,"Medical Data,Excel,Analytics",4,12308,2026-04-07
+HR Analyst,Tech,"SQL,Python,AI",6,14697,2026-05-05
+Software Engineer,Finance,"Accounting,SAP,Finance",8,14583,2026-04-28
+HR Analyst,Tech,"Power BI,AI,SQL",3,14443,2026-04-09
+HR Analyst,Real Estate,"Sales,Excel,CRM",5,4876,2026-05-09
+HR Analyst,Tech,"Excel,AI,Power BI",0,9281,2026-04-02
+Software Engineer,Tech,"SQL,Python,Power BI",5,8980,2026-04-15
+Software Engineer,Finance,"Accounting,Excel,SAP",0,4338,2026-05-27
+Accountant,Finance,"Finance,SAP,Excel",3,10356,2026-05-09
+Data Analyst,Real Estate,"Excel,Sales,CRM",3,6875,2026-05-08
+Data Analyst,Tech,"AI,SQL,Power BI",8,8964,2026-04-12
+Data Analyst,Finance,"Excel,Finance,SAP",8,9071,2026-06-07
+Business Analyst,Real Estate,"Excel,CRM,Sales",7,3570,2026-04-06
+Business Analyst,Tech,"Excel,Power BI,SQL",6,4676,2026-04-07
+Data Analyst,Real Estate,"Excel,Sales,CRM",5,7525,2026-05-18
+Data Analyst,Real Estate,"Sales,CRM,Excel",5,14978,2026-04-20
+Data Analyst,Hospitality,"Customer Service,Management",3,3284,2026-06-12
+Data Analyst,Tech,"Python,AI,Power BI",5,5746,2026-06-29
+HR Analyst,Hospitality,"Management,Customer Service",2,8701,2026-05-18
+Data Analyst,Healthcare,"Excel,Medical Data,Analytics",5,14870,2026-05-01
+Business Analyst,Healthcare,"Analytics,Medical Data,Excel",7,14435,2026-05-02
+Accountant,Hospitality,"Management,Customer Service",0,7599,2026-06-02
+Software Engineer,Finance,"Accounting,Finance,SAP",2,4818,2026-05-03
+Business Analyst,Tech,"SQL,Power BI,Excel",4,13730,2026-06-19
+Data Analyst,Healthcare,"Medical Data,Excel,Analytics",8,5833,2026-06-06
+HR Analyst,Hospitality,"Management,Customer Service",4,8645,2026-06-02
+Business Analyst,Tech,"Excel,Python,AI",0,6481,2026-06-06
+HR Analyst,Real Estate,"Excel,Sales,CRM",0,7140,2026-04-04
+Data Analyst,Hospitality,"Customer Service,Management",2,4090,2026-04-21
+Accountant,Hospitality,"Management,Customer Service",6,7701,2026-05-06
+Software Engineer,Real Estate,"CRM,Excel,Sales",8,10770,2026-05-04
+Data Analyst,Finance,"SAP,Finance,Excel",4,10565,2026-04-10
+Software Engineer,Healthcare,"Medical Data,Excel,Analytics",0,6424,2026-04-30
+Software Engineer,Healthcare,"Medical Data,Analytics,Excel",7,3736,2026-04-04
+Accountant,Tech,"SQL,Excel,AI",7,5252,2026-04-15
+Accountant,Healthcare,"Medical Data,Analytics,Excel",3,14360,2026-04-06
+Software Engineer,Real Estate,"Excel,Sales,CRM",6,4314,2026-06-19
+Business Analyst,Healthcare,"Medical Data,Analytics,Excel",8,6108,2026-04-23
+Accountant,Real Estate,"CRM,Sales,Excel",1,9211,2026-05-08
+Accountant,Hospitality,"Customer Service,Management",1,8044,2026-05-20
+Business Analyst,Tech,"Python,SQL,Excel",2,6584,2026-05-11
+Data Analyst,Real Estate,"Excel,Sales,CRM",2,6481,2026-06-27
+Accountant,Real Estate,"Excel,CRM,Sales",5,12763,2026-05-11
+Accountant,Hospitality,"Customer Service,Management",5,11028,2026-06-26
+HR Analyst,Real Estate,"Sales,CRM,Excel",4,9966,2026-06-19
+Software Engineer,Real Estate,"Sales,CRM,Excel",1,6337,2026-05-08
+Data Analyst,Finance,"Accounting,Finance,Excel",6,14349,2026-06-23
+Business Analyst,Hospitality,"Management,Customer Service",8,14827,2026-06-01
+Business Analyst,Tech,"Excel,SQL,Python",3,7723,2026-04-26
+Software Engineer,Finance,"Excel,Finance,Accounting",0,9709,2026-06-29
+Data Analyst,Hospitality,"Customer Service,Management",1,9019,2026-05-25
+Software Engineer,Tech,"Power BI,SQL,Python",0,13043,2026-05-10
+Software Engineer,Real Estate,"Excel,Sales,CRM",1,3046,2026-04-23
+Accountant,Hospitality,"Customer Service,Management",7,7798,2026-04-18
+Accountant,Tech,"Excel,SQL,AI",5,13132,2026-05-08
+Business Analyst,Hospitality,"Customer Service,Management",6,14882,2026-04-26
+Accountant,Finance,"SAP,Finance,Accounting",3,5974,2026-06-03
+Accountant,Healthcare,"Analytics,Excel,Medical Data",3,9334,2026-06-05
+Data Analyst,Finance,"Finance,Accounting,SAP",8,8304,2026-04-06
+Business Analyst,Healthcare,"Analytics,Medical Data,Excel",0,5872,2026-04-22
+Data Analyst,Tech,"Python,Power BI,Excel",4,4991,2026-04-23
+Software Engineer,Finance,"Excel,Accounting,Finance",8,6347,2026-04-16
+Software Engineer,Tech,"Python,AI,SQL",8,8912,2026-05-09
+Data Analyst,Finance,"Accounting,Excel,SAP",8,10898,2026-05-06
+HR Analyst,Tech,"Excel,SQL,Python",1,14777,2026-05-20
+Data Analyst,Tech,"Python,Excel,AI",3,12907,2026-05-13
+Accountant,Hospitality,"Management,Customer Service",5,14122,2026-05-31
+Accountant,Hospitality,"Customer Service,Management",2,8409,2026-05-28
+HR Analyst,Tech,"SQL,Python,AI",1,3053,2026-06-12
+Accountant,Healthcare,"Analytics,Excel,Medical Data",7,9473,2026-06-10
+Software Engineer,Tech,"SQL,AI,Excel",2,11464,2026-06-01
+HR Analyst,Tech,"Excel,AI,SQL",3,6520,2026-04-23
+HR Analyst,Finance,"Finance,SAP,Accounting",1,6309,2026-04-04
+Software Engineer,Real Estate,"Excel,Sales,CRM",2,3583,2026-05-21
+Data Analyst,Hospitality,"Management,Customer Service",1,8211,2026-05-27
+Data Analyst,Real Estate,"Sales,Excel,CRM",5,7283,2026-04-27
+Software Engineer,Real Estate,"Sales,Excel,CRM",3,12251,2026-04-09
+Business Analyst,Real Estate,"Sales,CRM,Excel",0,10679,2026-05-25
+HR Analyst,Real Estate,"Excel,Sales,CRM",3,4009,2026-04-22
+HR Analyst,Hospitality,"Customer Service,Management",4,9676,2026-04-26
+Business Analyst,Finance,"Excel,Finance,Accounting",5,13920,2026-05-28
+HR Analyst,Hospitality,"Customer Service,Management",0,4119,2026-06-08
+Business Analyst,Finance,"Accounting,Excel,SAP",2,10371,2026-04-23
+HR Analyst,Healthcare,"Excel,Medical Data,Analytics",1,4047,2026-06-01
+HR Analyst,Healthcare,"Excel,Medical Data,Analytics",8,7640,2026-05-29
+Business Analyst,Finance,"Accounting,Excel,SAP",0,4357,2026-04-16
+Data Analyst,Tech,"AI,Python,Power BI",1,7469,2026-04-05
+HR Analyst,Finance,"SAP,Finance,Excel",6,11679,2026-04-20
+Accountant,Hospitality,"Customer Service,Management",0,10271,2026-06-10
+HR Analyst,Healthcare,"Analytics,Medical Data,Excel",1,3470,2026-06-07
+Software Engineer,Tech,"SQL,Python,Power BI",2,4536,2026-05-09
+Data Analyst,Healthcare,"Medical Data,Analytics,Excel",8,7242,2026-06-26
+Software Engineer,Hospitality,"Customer Service,Management",0,14066,2026-05-08
+Software Engineer,Real Estate,"Sales,CRM,Excel",6,13046,2026-06-28
+Software Engineer,Healthcare,"Excel,Medical Data,Analytics",1,11241,2026-04-21
+Software Engineer,Hospitality,"Management,Customer Service",1,3817,2026-04-02
+HR Analyst,Healthcare,"Excel,Analytics,Medical Data",8,9569,2026-04-20
+Data Analyst,Hospitality,"Customer Service,Management",5,8202,2026-06-18
+Software Engineer,Tech,"SQL,Power BI,Excel",5,13788,2026-04-20
+Software Engineer,Healthcare,"Analytics,Medical Data,Excel",6,11506,2026-04-12
+Software Engineer,Healthcare,"Excel,Analytics,Medical Data",1,5483,2026-05-22
+Business Analyst,Healthcare,"Analytics,Medical Data,Excel",7,10995,2026-05-28
+Business Analyst,Healthcare,"Analytics,Excel,Medical Data",7,10188,2026-04-08
+Data Analyst,Finance,"Excel,SAP,Finance",1,7290,2026-05-08
+Data Analyst,Finance,"Accounting,SAP,Excel",1,7221,2026-05-10
+Software Engineer,Healthcare,"Excel,Analytics,Medical Data",1,12549,2026-04-17
+HR Analyst,Tech,"Excel,Python,Power BI",7,10822,2026-05-10
+Accountant,Tech,"AI,SQL,Power BI",4,12934,2026-06-12
+Business Analyst,Hospitality,"Customer Service,Management",2,9294,2026-06-08
+Software Engineer,Healthcare,"Analytics,Medical Data,Excel",8,14766,2026-04-10
+Accountant,Finance,"Accounting,SAP,Excel",0,8870,2026-04-03
+Data Analyst,Real Estate,"CRM,Sales,Excel",5,3205,2026-05-19
+HR Analyst,Healthcare,"Medical Data,Excel,Analytics",5,4272,2026-04-19
+HR Analyst,Tech,"AI,Power BI,Python",8,8066,2026-04-29
+HR Analyst,Tech,"Excel,AI,Power BI",2,11890,2026-06-16
+Accountant,Tech,"AI,Excel,SQL",4,6034,2026-04-30
+Data Analyst,Healthcare,"Analytics,Excel,Medical Data",8,9868,2026-06-09
+Data Analyst,Real Estate,"Sales,Excel,CRM",8,10099,2026-04-29
+Business Analyst,Hospitality,"Management,Customer Service",2,14034,2026-05-25
+HR Analyst,Finance,"Excel,SAP,Finance",5,7250,2026-05-02
+Accountant,Tech,"Python,AI,Power BI",5,11037,2026-05-15
+Accountant,Healthcare,"Medical Data,Analytics,Excel",6,10302,2026-05-08
+HR Analyst,Healthcare,"Analytics,Medical Data,Excel",8,9741,2026-06-02
+Business Analyst,Hospitality,"Management,Customer Service",1,12241,2026-04-25
+Software Engineer,Hospitality,"Customer Service,Management",0,10018,2026-06-24
+HR Analyst,Tech,"Python,AI,SQL",7,6322,2026-04-01
+Accountant,Real Estate,"Excel,CRM,Sales",1,11135,2026-06-04
+HR Analyst,Tech,"Python,Excel,SQL",3,11502,2026-04-27
+HR Analyst,Finance,"Accounting,Excel,Finance",2,14128,2026-06-11
+Business Analyst,Healthcare,"Analytics,Medical Data,Excel",8,13953,2026-06-18
+Data Analyst,Healthcare,"Excel,Medical Data,Analytics",1,13504,2026-05-24
+Data Analyst,Tech,"Excel,Power BI,AI",4,13138,2026-04-20
+Accountant,Healthcare,"Medical Data,Analytics,Excel",3,10622,2026-05-31
+Data Analyst,Finance,"Accounting,Excel,Finance",3,13988,2026-05-13
+Business Analyst,Healthcare,"Analytics,Medical Data,Excel",1,13962,2026-04-17
+HR Analyst,Real Estate,"CRM,Excel,Sales",3,13286,2026-05-23
+Data Analyst,Finance,"SAP,Excel,Finance",8,12429,2026-05-12
+Software Engineer,Tech,"Python,SQL,AI",6,4932,2026-04-20
+Software Engineer,Healthcare,"Medical Data,Analytics,Excel",0,14742,2026-05-16
+Business Analyst,Finance,"Accounting,Finance,SAP",3,6835,2026-04-25
+Accountant,Healthcare,"Excel,Medical Data,Analytics",8,7092,2026-06-12
+Accountant,Finance,"SAP,Accounting,Finance",7,10304,2026-06-24
+HR Analyst,Real Estate,"Excel,Sales,CRM",4,13404,2026-04-07
+Business Analyst,Finance,"Accounting,Finance,SAP",1,4884,2026-04-22
+Business Analyst,Finance,"Accounting,Finance,Excel",1,13620,2026-04-23
+Business Analyst,Hospitality,"Customer Service,Management",6,9944,2026-04-12
+HR Analyst,Healthcare,"Analytics,Medical Data,Excel",4,10525,2026-06-27
+Software Engineer,Hospitality,"Management,Customer Service",2,10384,2026-05-08
+Accountant,Tech,"SQL,AI,Excel",2,8185,2026-06-24
+Business Analyst,Real Estate,"CRM,Excel,Sales",4,10452,2026-05-26
+Accountant,Real Estate,"Sales,CRM,Excel",3,5676,2026-05-25
+HR Analyst,Finance,"Finance,Excel,Accounting",7,8837,2026-04-28
+Business Analyst,Healthcare,"Medical Data,Analytics,Excel",5,9571,2026-04-09
+Business Analyst,Finance,"Accounting,Excel,SAP",4,12376,2026-05-03
+HR Analyst,Healthcare,"Analytics,Medical Data,Excel",5,14342,2026-06-25
+Data Analyst,Finance,"Excel,Finance,Accounting",5,7994,2026-05-28
+Business Analyst,Real Estate,"Excel,Sales,CRM",8,6345,2026-04-02
+Accountant,Hospitality,"Management,Customer Service",6,10455,2026-04-18
+Data Analyst,Hospitality,"Customer Service,Management",1,6017,2026-04-29
+HR Analyst,Real Estate,"Excel,Sales,CRM",0,6275,2026-06-11
+HR Analyst,Healthcare,"Excel,Medical Data,Analytics",5,7678,2026-05-06
+HR Analyst,Real Estate,"CRM,Excel,Sales",0,13787,2026-06-27
+HR Analyst,Healthcare,"Analytics,Medical Data,Excel",7,11572,2026-05-26
+Data Analyst,Healthcare,"Analytics,Excel,Medical Data",2,11156,2026-06-20
+Business Analyst,Finance,"SAP,Finance,Accounting",3,3525,2026-04-04
+Accountant,Finance,"SAP,Accounting,Finance",4,10159,2026-06-01
+Accountant,Finance,"Accounting,SAP,Excel",2,11523,2026-04-21
+Business Analyst,Finance,"Finance,SAP,Excel",1,10594,2026-04-05
+Software Engineer,Finance,"SAP,Excel,Finance",7,10148,2026-05-06
+HR Analyst,Hospitality,"Customer Service,Management",0,13113,2026-05-29
+Data Analyst,Finance,"SAP,Accounting,Excel",2,3860,2026-04-16
+Business Analyst,Finance,"Finance,Accounting,Excel",3,3823,2026-04-06
+Data Analyst,Tech,"AI,SQL,Power BI",6,4440,2026-06-16
+HR Analyst,Real Estate,"CRM,Sales,Excel",7,11690,2026-05-08
+Business Analyst,Real Estate,"Sales,CRM,Excel",1,10311,2026-05-28
+Data Analyst,Tech,"Python,AI,SQL",0,5179,2026-06-20
+Business Analyst,Finance,"Accounting,SAP,Finance",6,9076,2026-05-22
+Business Analyst,Real Estate,"Sales,Excel,CRM",3,7506,2026-04-14
+Accountant,Tech,"SQL,Power BI,Excel",2,11066,2026-04-06
+Accountant,Hospitality,"Customer Service,Management",1,8844,2026-05-12
+Business Analyst,Healthcare,"Analytics,Excel,Medical Data",8,11421,2026-05-10
+Business Analyst,Hospitality,"Customer Service,Management",1,12807,2026-04-29
+Accountant,Real Estate,"CRM,Sales,Excel",3,13703,2026-06-11
+HR Analyst,Hospitality,"Management,Customer Service",0,13534,2026-06-10
+Data Analyst,Healthcare,"Analytics,Medical Data,Excel",5,6680,2026-04-05
+Data Analyst,Real Estate,"CRM,Excel,Sales",7,6255,2026-06-17
+HR Analyst,Real Estate,"Excel,CRM,Sales",7,5739,2026-06-06
+Data Analyst,Tech,"Power BI,Python,AI",4,11486,2026-04-16
+HR Analyst,Healthcare,"Medical Data,Excel,Analytics",0,4336,2026-05-02
+Software Engineer,Real Estate,"Excel,Sales,CRM",6,13499,2026-06-07
+Accountant,Real Estate,"Excel,Sales,CRM",6,14638,2026-06-26
+Business Analyst,Finance,"SAP,Excel,Finance",5,9339,2026-05-01
+HR Analyst,Healthcare,"Excel,Analytics,Medical Data",6,7012,2026-06-27
+Data Analyst,Hospitality,"Management,Customer Service",0,9885,2026-05-19
+HR Analyst,Tech,"Python,SQL,Excel",3,14283,2026-05-30
+Software Engineer,Tech,"AI,Excel,SQL",7,5956,2026-05-21
+Data Analyst,Healthcare,"Excel,Analytics,Medical Data",1,12156,2026-05-07
+Accountant,Finance,"SAP,Accounting,Finance",3,14083,2026-04-12
+Business Analyst,Real Estate,"Sales,CRM,Excel",7,5323,2026-04-30
+Business Analyst,Real Estate,"CRM,Sales,Excel",4,5872,2026-05-14
+Business Analyst,Tech,"Excel,Power BI,Python",7,8539,2026-05-27
+Data Analyst,Real Estate,"Sales,CRM,Excel",8,6839,2026-06-12
+Data Analyst,Finance,"Finance,Accounting,Excel",6,6805,2026-04-08
+HR Analyst,Finance,"Finance,SAP,Accounting",6,14211,2026-05-24
+Accountant,Hospitality,"Customer Service,Management",2,7114,2026-04-08
+HR Analyst,Tech,"AI,SQL,Power BI",5,4217,2026-04-15
+Accountant,Tech,"SQL,Excel,Python",4,14742,2026-05-16
+HR Analyst,Tech,"Excel,Python,Power BI",8,12534,2026-05-03
+Business Analyst,Real Estate,"Excel,CRM,Sales",2,12551,2026-05-02
+Accountant,Hospitality,"Customer Service,Management",7,13169,2026-05-12
+HR Analyst,Real Estate,"Excel,Sales,CRM",6,3322,2026-04-28
+Software Engineer,Finance,"Excel,Accounting,Finance",2,3323,2026-05-08
+Business Analyst,Finance,"Accounting,Excel,Finance",4,4921,2026-06-19
+HR Analyst,Tech,"SQL,Power BI,AI",4,7922,2026-04-19
+Business Analyst,Finance,"Excel,Accounting,SAP",3,5572,2026-05-20
+Business Analyst,Tech,"Power BI,Python,AI",8,11587,2026-06-17
+Business Analyst,Real Estate,"CRM,Excel,Sales",3,4827,2026-05-16
+Software Engineer,Tech,"Excel,Python,SQL",4,7971,2026-04-16
+HR Analyst,Real Estate,"CRM,Sales,Excel",2,9685,2026-06-22
+HR Analyst,Real Estate,"CRM,Sales,Excel",4,14986,2026-04-09
+Business Analyst,Tech,"Power BI,Python,Excel",4,8997,2026-04-19
+HR Analyst,Tech,"Python,Excel,Power BI",1,7116,2026-06-23
+HR Analyst,Tech,"Power BI,AI,SQL",7,7170,2026-04-05
+HR Analyst,Finance,"Accounting,Finance,Excel",2,11678,2026-05-26
+HR Analyst,Tech,"AI,SQL,Python",1,10724,2026-04-04
+Data Analyst,Real Estate,"Excel,CRM,Sales",3,12670,2026-06-20
+HR Analyst,Real Estate,"Excel,Sales,CRM",3,10552,2026-04-19
+Data Analyst,Finance,"Excel,SAP,Accounting",2,8326,2026-05-31
+Accountant,Healthcare,"Medical Data,Analytics,Excel",4,5925,2026-04-17
+Data Analyst,Finance,"Accounting,SAP,Finance",5,7715,2026-05-18
+Accountant,Hospitality,"Customer Service,Management",8,11708,2026-05-05
+Business Analyst,Finance,"Accounting,SAP,Excel",7,9026,2026-05-03
+HR Analyst,Real Estate,"CRM,Excel,Sales",3,11340,2026-04-04
+Accountant,Tech,"Python,Power BI,SQL",1,12411,2026-05-28
+Business Analyst,Real Estate,"CRM,Sales,Excel",8,12198,2026-04-18
+Data Analyst,Real Estate,"Excel,CRM,Sales",4,7494,2026-04-30
+Accountant,Hospitality,"Customer Service,Management",8,4195,2026-05-17
+Business Analyst,Healthcare,"Medical Data,Analytics,Excel",8,5764,2026-06-26
+Business Analyst,Finance,"Accounting,Excel,SAP",8,6721,2026-05-23
+Data Analyst,Tech,"SQL,Python,AI",6,3027,2026-06-22
+Data Analyst,Healthcare,"Medical Data,Excel,Analytics",3,7505,2026-06-18
+HR Analyst,Finance,"Accounting,SAP,Finance",7,10937,2026-06-01
+Business Analyst,Healthcare,"Excel,Analytics,Medical Data",8,9557,2026-04-05
+HR Analyst,Finance,"Excel,SAP,Accounting",5,4134,2026-04-05
+Data Analyst,Hospitality,"Customer Service,Management",5,11439,2026-05-16
+Business Analyst,Real Estate,"CRM,Sales,Excel",1,6966,2026-04-29
+HR Analyst,Tech,"SQL,AI,Power BI",8,7156,2026-05-10
+Accountant,Tech,"Python,AI,Excel",5,6252,2026-06-12
+Software Engineer,Finance,"Finance,Excel,SAP",7,14595,2026-06-08
+Business Analyst,Healthcare,"Medical Data,Analytics,Excel",5,12135,2026-04-05
+Business Analyst,Hospitality,"Customer Service,Management",4,6361,2026-04-04
+HR Analyst,Healthcare,"Excel,Medical Data,Analytics",0,5028,2026-06-08
+Software Engineer,Healthcare,"Medical Data,Analytics,Excel",5,6944,2026-05-27
+Accountant,Real Estate,"Excel,Sales,CRM",2,9753,2026-06-24
+Data Analyst,Healthcare,"Excel,Medical Data,Analytics",6,14074,2026-04-03
+Accountant,Finance,"SAP,Finance,Excel",3,4092,2026-04-16
+HR Analyst,Hospitality,"Customer Service,Management",8,4690,2026-04-15
+Data Analyst,Healthcare,"Analytics,Medical Data,Excel",4,13012,2026-05-04
+Data Analyst,Finance,"SAP,Accounting,Excel",2,7287,2026-04-25
+HR Analyst,Tech,"AI,Python,Power BI",1,7774,2026-05-08
+Business Analyst,Tech,"SQL,Excel,AI",2,9970,2026-06-02
+HR Analyst,Finance,"SAP,Accounting,Excel",6,9098,2026-06-11
+Data Analyst,Tech,"Excel,AI,Power BI",7,3276,2026-04-24
+Data Analyst,Tech,"Excel,SQL,Power BI",2,14370,2026-06-04
+Accountant,Tech,"AI,Excel,Python",6,9858,2026-04-10
+HR Analyst,Tech,"AI,SQL,Python",5,9262,2026-05-01
+Software Engineer,Hospitality,"Customer Service,Management",8,12481,2026-06-06
+Software Engineer,Hospitality,"Customer Service,Management",7,6378,2026-06-29
+HR Analyst,Healthcare,"Analytics,Medical Data,Excel",3,12918,2026-06-21
+Data Analyst,Tech,"Python,AI,SQL",0,3084,2026-05-31
+Software Engineer,Finance,"Excel,Accounting,SAP",4,13948,2026-05-24
+Data Analyst,Hospitality,"Management,Customer Service",4,6925,2026-04-20
+HR Analyst,Hospitality,"Management,Customer Service",0,11681,2026-05-02
+Software Engineer,Hospitality,"Customer Service,Management",1,8119,2026-06-07
+Business Analyst,Real Estate,"Sales,Excel,CRM",5,13242,2026-06-28
+Data Analyst,Healthcare,"Analytics,Excel,Medical Data",3,5842,2026-05-08
+Accountant,Hospitality,"Management,Customer Service",8,4595,2026-06-01
+HR Analyst,Real Estate,"CRM,Sales,Excel",4,5581,2026-05-21
+Data Analyst,Healthcare,"Excel,Medical Data,Analytics",1,12116,2026-05-07
+Software Engineer,Finance,"Accounting,Finance,SAP",1,13458,2026-04-07
+Business Analyst,Tech,"Python,Excel,SQL",5,4944,2026-05-18
+Software Engineer,Real Estate,"CRM,Excel,Sales",2,4437,2026-06-26
+Software Engineer,Hospitality,"Customer Service,Management",2,11081,2026-04-19
+Business Analyst,Hospitality,"Customer Service,Management",4,4639,2026-04-18
+Data Analyst,Tech,"AI,Excel,Power BI",4,11967,2026-06-09
+Business Analyst,Finance,"Accounting,SAP,Excel",7,3325,2026-04-23
+Data Analyst,Tech,"Power BI,SQL,Python",5,6747,2026-04-22
+HR Analyst,Real Estate,"CRM,Excel,Sales",6,10001,2026-06-05
+Business Analyst,Hospitality,"Management,Customer Service",1,4946,2026-04-21
+HR Analyst,Tech,"Python,AI,Power BI",8,13766,2026-05-17
+Data Analyst,Tech,"SQL,AI,Excel",5,3783,2026-06-23
+HR Analyst,Hospitality,"Management,Customer Service",6,5835,2026-06-10
+HR Analyst,Hospitality,"Management,Customer Service",1,8683,2026-04-04
+Accountant,Finance,"SAP,Finance,Excel",5,6321,2026-06-09
+Accountant,Healthcare,"Excel,Analytics,Medical Data",5,4876,2026-04-06
+Data Analyst,Hospitality,"Customer Service,Management",5,10578,2026-05-16
+HR Analyst,Real Estate,"Sales,CRM,Excel",2,13709,2026-06-22
+Software Engineer,Real Estate,"Sales,Excel,CRM",6,6767,2026-06-01
+HR Analyst,Hospitality,"Management,Customer Service",4,13239,2026-06-02
+Accountant,Real Estate,"Excel,CRM,Sales",0,7104,2026-05-30
+Data Analyst,Real Estate,"CRM,Sales,Excel",4,5823,2026-06-22
+Software Engineer,Real Estate,"Sales,Excel,CRM",5,4567,2026-05-09
+Data Analyst,Finance,"Accounting,Finance,Excel",0,12027,2026-05-17
+Data Analyst,Tech,"SQL,AI,Python",8,12668,2026-05-17
+Business Analyst,Hospitality,"Customer Service,Management",4,7995,2026-06-09
+Business Analyst,Real Estate,"CRM,Excel,Sales",6,6142,2026-05-17
+HR Analyst,Hospitality,"Management,Customer Service",4,6166,2026-05-14
+Accountant,Hospitality,"Customer Service,Management",0,6261,2026-04-13
+Business Analyst,Hospitality,"Management,Customer Service",0,13211,2026-05-28
+Business Analyst,Healthcare,"Medical Data,Analytics,Excel",4,5745,2026-04-20
+Software Engineer,Healthcare,"Analytics,Medical Data,Excel",3,11637,2026-06-07
+HR Analyst,Tech,"SQL,Excel,Power BI",2,4320,2026-04-16
+Data Analyst,Hospitality,"Customer Service,Management",2,14296,2026-05-03
+Accountant,Hospitality,"Management,Customer Service",7,8262,2026-05-13
+Accountant,Tech,"AI,Python,Excel",5,6649,2026-04-07
+Data Analyst,Finance,"Accounting,Finance,SAP",2,9236,2026-04-30
+Business Analyst,Hospitality,"Customer Service,Management",7,10408,2026-06-20
+Business Analyst,Tech,"AI,SQL,Power BI",3,4977,2026-05-24
+Accountant,Tech,"SQL,Python,AI",4,7935,2026-05-12
+Data Analyst,Tech,"Power BI,Excel,AI",7,13376,2026-06-12
+HR Analyst,Finance,"Accounting,Excel,SAP",6,13760,2026-04-22
+Software Engineer,Tech,"AI,Excel,Power BI",3,13774,2026-05-18
+Software Engineer,Finance,"Accounting,Finance,SAP",2,5035,2026-05-02
+Data Analyst,Real Estate,"Sales,CRM,Excel",6,13785,2026-04-24
+Data Analyst,Tech,"Power BI,AI,Python",2,9661,2026-05-01
+Business Analyst,Real Estate,"CRM,Sales,Excel",8,9988,2026-06-23
+Accountant,Healthcare,"Excel,Medical Data,Analytics",2,11951,2026-05-09
+HR Analyst,Tech,"SQL,Excel,Power BI",6,7490,2026-04-22
+HR Analyst,Real Estate,"Sales,CRM,Excel",8,12208,2026-04-06
+HR Analyst,Real Estate,"Sales,Excel,CRM",6,11290,2026-04-18
+HR Analyst,Hospitality,"Management,Customer Service",2,9647,2026-06-15
+Software Engineer,Finance,"Accounting,Finance,Excel",2,9541,2026-06-23
+Accountant,Healthcare,"Analytics,Medical Data,Excel",2,5002,2026-06-02
+HR Analyst,Real Estate,"Sales,Excel,CRM",0,12898,2026-05-02
+Data Analyst,Healthcare,"Excel,Medical Data,Analytics",1,5241,2026-04-20
+Software Engineer,Healthcare,"Medical Data,Analytics,Excel",1,10597,2026-05-02
+Accountant,Tech,"AI,Python,Excel",7,6083,2026-05-18
+HR Analyst,Tech,"Excel,Python,SQL",4,12627,2026-06-24
+Business Analyst,Hospitality,"Customer Service,Management",2,11092,2026-05-03
+Data Analyst,Real Estate,"Sales,CRM,Excel",0,5198,2026-05-21
+HR Analyst,Healthcare,"Excel,Analytics,Medical Data",6,12564,2026-04-06
+Business Analyst,Healthcare,"Analytics,Medical Data,Excel",4,7961,2026-05-10
+Accountant,Real Estate,"Sales,Excel,CRM",2,6516,2026-05-19
+Software Engineer,Finance,"SAP,Finance,Excel",7,9984,2026-05-01
+Data Analyst,Hospitality,"Management,Customer Service",0,9000,2026-06-26
+Software Engineer,Finance,"Accounting,Finance,SAP",8,10197,2026-06-28
+Accountant,Healthcare,"Excel,Analytics,Medical Data",4,4997,2026-05-22
+Business Analyst,Finance,"Accounting,Finance,SAP",7,6387,2026-04-10
+HR Analyst,Real Estate,"Excel,Sales,CRM",0,13811,2026-05-13
+Business Analyst,Real Estate,"CRM,Excel,Sales",0,3776,2026-06-11
+Accountant,Tech,"Excel,Python,Power BI",6,10707,2026-05-04
+Accountant,Tech,"Excel,SQL,AI",2,4776,2026-06-06
+Business Analyst,Real Estate,"Sales,CRM,Excel",6,12781,2026-06-20
+Business Analyst,Tech,"AI,SQL,Power BI",2,10168,2026-06-20
+Accountant,Finance,"SAP,Finance,Excel",7,4794,2026-06-22
+Data Analyst,Finance,"Accounting,SAP,Finance",2,4771,2026-05-13
+Business Analyst,Tech,"Python,Excel,SQL",5,5093,2026-06-28
+Data Analyst,Finance,"Excel,SAP,Finance",0,5702,2026-04-05
+Data Analyst,Tech,"SQL,AI,Power BI",2,14341,2026-06-11
+HR Analyst,Healthcare,"Analytics,Medical Data,Excel",5,5661,2026-05-21
+Software Engineer,Finance,"SAP,Accounting,Finance",1,3824,2026-04-25
+Software Engineer,Hospitality,"Customer Service,Management",7,5034,2026-06-10
+Software Engineer,Real Estate,"Excel,Sales,CRM",3,12305,2026-04-17
+Data Analyst,Finance,"Excel,Finance,Accounting",2,6069,2026-05-29
+Accountant,Hospitality,"Customer Service,Management",3,4626,2026-06-21
+HR Analyst,Real Estate,"Excel,Sales,CRM",5,3884,2026-05-16
+Data Analyst,Healthcare,"Analytics,Excel,Medical Data",8,12910,2026-06-14
+Accountant,Healthcare,"Medical Data,Analytics,Excel",8,3800,2026-06-27
+Data Analyst,Healthcare,"Excel,Medical Data,Analytics",5,14589,2026-04-29
+Software Engineer,Real Estate,"CRM,Sales,Excel",1,10603,2026-06-22
+Accountant,Real Estate,"CRM,Sales,Excel",2,8767,2026-05-29
+Accountant,Hospitality,"Management,Customer Service",3,11880,2026-05-29
+Software Engineer,Hospitality,"Customer Service,Management",5,6903,2026-05-14
+Software Engineer,Healthcare,"Medical Data,Analytics,Excel",3,7334,2026-04-17
+Data Analyst,Tech,"Excel,Python,SQL",5,3550,2026-04-30
+HR Analyst,Real Estate,"Sales,CRM,Excel",4,13839,2026-05-04
+Software Engineer,Finance,"Finance,Accounting,SAP",2,9999,2026-05-28
+Accountant,Tech,"Power BI,Excel,Python",5,5372,2026-05-03
+Software Engineer,Hospitality,"Management,Customer Service",7,3688,2026-06-21
+HR Analyst,Finance,"Accounting,Excel,Finance",5,11880,2026-05-18
+Software Engineer,Healthcare,"Medical Data,Analytics,Excel",7,10757,2026-06-21
+Business Analyst,Finance,"SAP,Accounting,Finance",4,14760,2026-06-01
